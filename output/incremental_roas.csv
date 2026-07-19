@@ -1,0 +1,5 @@
+scenario,forecast_period_days,budget_vs_current,incremental_revenue_p50,incremental_roas
+conservative,30,-60960.20000000001,-176644.03000000003,2.9
+current,30,0.0,0.0,baseline
+growth,30,60960.18999999997,262560.6099999999,4.31
+aggressive,30,121920.38999999998,560021.23,4.59
